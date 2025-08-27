@@ -1,0 +1,50 @@
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csprojResolveAssemblyReference.cache
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csprojResolveAssemblyReference.cache
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+C:\Users\Estudiante\Desktop\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csprojResolveAssemblyReference.cache
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csprojResolveAssemblyReference.cache
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+F:\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.xml
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.dll
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.xml
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csprojResolveAssemblyReference.cache
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+G:\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\logicaNegocio.pdb
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\BaseDAO.pdb
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\bin\Debug\itextsharp.xml
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNe.507A7572.Up2Date
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\logicaNegocio\obj\Debug\logicaNegocio.pdb

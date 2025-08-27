@@ -1,0 +1,21 @@
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.dll
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.pdb
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.csprojResolveAssemblyReference.cache
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.dll
+c:\users\giancarlo\documents\visual studio 2015\Projects\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\baseDAO.csprojResolveAssemblyReference.cache
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.pdb
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\itextsharp.dll
+C:\Users\Estudiante\Desktop\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\itextsharp.xml
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\BaseDAO.pdb
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\itextsharp.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\bin\Debug\itextsharp.xml
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\baseDAO.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\baseDAO.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\baseDAO.csproj.Up2Date
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.dll
+C:\Users\Usuario\Documents\Git Uploads\ProyectoNuevo\Proiecto de Programazion\sgpRestaurantico\BaseDAO\obj\Debug\BaseDAO.pdb
